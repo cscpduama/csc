@@ -158,8 +158,8 @@
         Dept. of Computer Science · PDUAM Amjonga, Goalpara
       </div>
       <div class="mob-footer-email">
-        <a href="mailto:csc@pduamamjonga.in">
-          <i class="fa-solid fa-envelope"></i> csc@pduamamjonga.in
+        <a href="mailto:contact@csc.pduamamjonga.ac.in">
+          <i class="fa-solid fa-envelope"></i> contact@csc.pduamamjonga.ac.in
         </a>
       </div>
     </div>
@@ -192,9 +192,9 @@
           <h4>Contact Us</h4>
           <div class="ftr-bc-item">
             <div class="ftr-email-boxes">
-              <a href="mailto:csc@pduamamjonga.in" class="ftr-email-box">
+              <a href="mailto:contact@csc.pduamamjonga.ac.in" class="ftr-email-box">
                 <i class="fa-solid fa-envelope"></i>
-                <span>csc@pduamamjonga.in</span>
+                <span>contact@csc.pduamamjonga.ac.in</span>
               </a>
               <a href="mailto:pduamcsc2017@gmail.com" class="ftr-email-box">
                 <i class="fa-solid fa-envelope"></i>
@@ -249,9 +249,9 @@
           <h4>Contact Us</h4>
           <div class="ftr-bc-item">
             <div class="ftr-email-boxes">
-              <a href="mailto:csc@pduamamjonga.in" class="ftr-email-box">
+              <a href="mailto:contact@csc.pduamamjonga.ac.in" class="ftr-email-box">
                 <i class="fa-solid fa-envelope"></i>
-                <span>csc@pduamamjonga.in</span>
+                <span>contact@csc.pduamamjonga.ac.in</span>
               </a>
               <a href="mailto:pduamcsc2017@gmail.com" class="ftr-email-box">
                 <i class="fa-solid fa-envelope"></i>
